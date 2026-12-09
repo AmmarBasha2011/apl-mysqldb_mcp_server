@@ -1,20 +1,20 @@
 {
-  "name": "mysqldb_mcp_server",
-  "package": "mysqldb-mcp-server",
-  "version": "1.0.0",
-  "title": "مكتبة mysqldb_mcp_server — مكتبة mysqldb_mcp_server للغة APL للغة APL",
-  "description": "مكتبة mysqldb_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة mysqldb_mcp_server.",
-  "entry": "mysqldb_mcp_server_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mysqldb-mcp-server"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mysqldb_mcp_server"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mysqldb_mcp_server"
+ "name": "mysqldb_mcp_server",
+ "package": "mysqldb-mcp-server",
+ "version": "1.0.0",
+ "title": "مكتبة mysqldb_mcp_server للغة APL",
+ "description": "مكتبة mysqldb_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة mysqldb_mcp_server.",
+ "entry": "mysqldb_mcp_server_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mysqldb-mcp-server"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mysqldb_mcp_server"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mysqldb_mcp_server"
 }
